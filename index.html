@@ -90,10 +90,10 @@
     }
 
     /* ---------- sidebar ---------- */
-    .id {
-      position: sticky;
-      top: 5rem;
-      align-self: start;
+    .id { align-self: start; }
+    /* keep the sidebar in view only when the window is tall enough to show all of it */
+    @media (min-height: 46rem) {
+      .id { position: sticky; top: 5rem; }
     }
 
     .photo {
@@ -420,7 +420,7 @@
         <p>
           I am a PhD student in the <a href="https://www.lip6.fr/recherche/team.php?acronyme=RO&amp;LANG=en" target="_blank" rel="noopener">Operations Research</a>
           team at <a href="https://www.lip6.fr/?LANG=en" target="_blank" rel="noopener">LIP6</a>, Sorbonne Université.
-          I am fortunate to be supervised by <a href="https://webia.lip6.fr/~bampise/" target="_blank" rel="noopener">Evripidis&nbsp;Bampis</a> (SU)
+          I am fortunate to be supervised by <a href="https://www.lip6.fr/Evripidis.Bampis/" target="_blank" rel="noopener">Evripidis&nbsp;Bampis</a> (SU)
           and <a href="http://www.softlab.ntua.gr/~fotakis/" target="_blank" rel="noopener">Dimitris&nbsp;Fotakis</a> (NTUA &amp; Archimedes RU).
           My research focuses on greedy <span class="nobr">learning-augmented</span> algorithms and combinatorial optimization.
         </p>
@@ -509,7 +509,7 @@
 
         <h3>Research visits</h3>
         <ul class="bullets">
-          <li>University of Bremen, December 2026, hosted by Michalis&nbsp;Xefteris</li>
+          <li>University of Bremen (group of <a class="quiet-link" href="https://www.uni-bremen.de/en/cslog/nmegow" target="_blank" rel="noopener">Nicole&nbsp;Megow</a>), December 2026, hosted by <a class="quiet-link" href="https://mxef.github.io/" target="_blank" rel="noopener">Michalis&nbsp;Xefteris</a></li>
         </ul>
 
         <h3>Service</h3>
